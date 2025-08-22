@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#F8A956"             # Naranja suave (rostro del personaje)
+backgroundColor = "#FFF5E5"          # Fondo claro inspirado en el degradado del fondo
+secondaryBackgroundColor = "#6b5a8b" # Naranja pastel más suave (bordes y brillo)
+textColor = "#3A1C4A"                # Morado oscuro (ojos y contorno)
+font = "sans serif"
